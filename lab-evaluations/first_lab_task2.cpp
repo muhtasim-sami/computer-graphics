@@ -14,31 +14,31 @@ void display() {
 	//glPointSize(10);
 	//glBegin(GL_POINTS);
 
-	glLineWidth(10);
+	// glLineWidth(10);
 	glBegin(GL_POLYGON); 			// Points lines polygon
 
 
 	glColor3f(1,0,0);
 	glVertex2f(50,50);
 
-	glColor3f(1,0,0);
+	// glColor3f(1,0,0);
 	glVertex2f(80, 250);
 	
 
-	glColor3f(1,0,0);
+	//glColor3f(1,0,0);
 	glVertex2f(50,50);
 
-	glColor3f(1,0,0);
+	// glColor3f(1,0,0);
 	glVertex2f(250, 50);
 
 
-	glColor3f(1,0,0);
+	// glColor3f(1,0,0);
 	glVertex2f(220, 250);
 
-	glColor3f(1,0,0);
+	// glColor3f(1,0,0);
 	glVertex2f(80,250);
 
-	glColor3f(1,0,0);
+	// glColor3f(1,0,0);
 	glVertex2f(200, 250);
 
 	glColor3f(1,0,0);
